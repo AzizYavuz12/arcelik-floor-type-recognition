@@ -62,7 +62,7 @@ Nasıl Kullanılır?
 Depoyu klonlayın:
 
 Bash
-git clone https://github.com/kullaniciadiniz/floor-type-recognition.git
+git clone https://github.com/AzizYavuz12/arcelik-floor-type-recognition.git
 Gerekli kütüphaneleri yükleyin:
 
 Bash
